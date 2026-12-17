@@ -16,16 +16,11 @@
 
 ## 🧑‍💻 About Me
 
-```sql
-SELECT * FROM analysts WHERE name = 'Naman Chhetri';
-```
-
-| Field | Value |
-|-------|-------|
-| 🎯 **Looking for** | Data analyst internships / entry-level roles |
-| 🔭 **Learning** | Advanced Excel, SQL, Power BI, Python |
-| 🌱 **Building** | Data cleaning, EDA and dashboard projects |
-| 💬 **Ask me about** | Excel, SQL, Python, data visualization |
+- 🎓 Aspiring data analyst passionate about finding stories in data
+- 🔭 Currently learning: **advanced Excel, SQL, Power BI, Python**
+- 🌱 Building projects in data cleaning, EDA, and dashboarding
+- 💬 Ask me about: **Excel, SQL, Python, data visualization**
+- 🎯 Looking for: **data analyst internships / entry-level roles**
 
 ---
 
@@ -38,14 +33,36 @@ flowchart LR
 
 ---
 
-## 🛠️ Toolkit
+## 🛠️ Tech Stack & Tools
 
-| Area | Tools |
-|------|-------|
-| **Query & Database** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
-| **Visualization & BI** | ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=flat-square) |
-| **Workflow** | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+<details open>
+<summary><b>Click to show or hide my toolkit</b></summary>
+<br>
+
+**Languages & Querying**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Libraries**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge)
+
+**Visualization & BI**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</details>
 
 ---
 
@@ -65,14 +82,34 @@ flowchart LR
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=naman-chhteri&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naman-chhteri&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naman-chhteri&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naman-chhteri&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-<p align="center">I'm open to opportunities, collaborations and feedback on my projects.<br><i>⭐ Thanks for stopping by!</i></p>
+## 📫 Let's Connect
+
+I'm open to opportunities, collaborations, and feedback on my projects.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/naman-chhetri/)
+
+<p align="center"><i>⭐ Thanks for stopping by!</i></p>
 
 <p align="center">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
 </p>
+<!--
+**naman-chhteri/naman-chhteri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
